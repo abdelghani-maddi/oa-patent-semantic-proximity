@@ -1,6 +1,6 @@
 # Data and reproduction requirements
 
-The data archive should be stored separately from this repository. No raw abstracts, large record-level datasets or credentials are distributed here. The exact source snapshot dates, archives, versions and reuse conditions must be confirmed from the research records before release. A permanent dataset DOI has not yet been supplied.
+The analytical data and numerical reference outputs are archived on Zenodo: https://doi.org/10.5281/zenodo.25523582 (version 1.0, CC BY-NC 4.0). Download `semantic_full_scored_pairs_rich.rds`, `semantic_scores_multi_body.csv`, `QSS_reference_outputs_and_documentation.zip` and `README.md`. No raw abstracts or full upstream corpus are redistributed. The documentation ZIP contains `SOURCE_RIGHTS.md`, `REPRODUCIBILITY.md`, the data dictionary, checksums and verification instructions. The exact historical source releases and extraction dates remain to be confirmed.
 
 ## Sources and inputs
 
@@ -22,6 +22,14 @@ The study links USPTO patent non-patent references (Marx & Fuegi / Reliance on S
 | `outputs_semantic_validation/semantic_scores_multi_body.csv` | Historical validation score file used to calculate the validation tables |
 
 The inventory detects column aliases and alternate names described in `00_config.R`. Use a single input directory and explicit paths instead of relying on historical output folders.
+
+## Source licenses and attribution
+
+- Reliance on Science (Marx & Fuegi): CC BY-NC 4.0 (https://relianceonscience.org/). The archived linkages derive from this resource; the exact historical input release and checksum remain to be recovered.
+- OpenAlex metadata: CC0 (https://docs.openalex.org/). Third-party text rights are separate; no raw abstracts are redistributed.
+- PatentsView: source of patent metadata/abstracts (https://patentsview.org/); raw abstract text is not included in the deposit.
+
+The deposit's CC BY-NC 4.0 license covers the shared analytical data and reference outputs without extending the software's MIT license to data or overriding upstream rights.
 
 ## Core variables
 
@@ -54,7 +62,7 @@ The coverage rates differ strongly by position, and the scored sample is not a u
 
 - Identify and freeze the original citation and OpenAlex source releases/extraction dates, exact upstream extraction and join scripts, original patent–publication abstract-pair files and validation pairs/scores.
 - The script originally named 04_build_semantic_inputs.R was a placeholder, not the code that assembled these pairs. The gap cannot be filled by inventing the upstream steps.
-- Retrieve the unfiltered rich scores, metadata snapshot and input tables; the filtered analytical RDS has already been located in the analysis archive.
-- Confirm data redistribution permissions, especially for full abstract text; consider depositing permissible identifiers, metadata and scores instead of redistributing text where rights are uncertain.
-- Deposit reusable analytical data and a manifest with file checksums and source versions in an appropriate repository and record its DOI here.
+- Retrieve the unfiltered rich scores, metadata snapshot and input tables; the filtered analytical RDS is available on Zenodo.
+- Confirm the exact original data releases and their reuse terms against the frozen input files, if recovered. The deposit contains identifiers, metadata and scores, not full abstract text.
+- The analytical data and checksum manifest are deposited on Zenodo; incorporate recovered upstream inputs and precise release dates if permitted.
 - Record R/Python environments, exact model versions and the results of a complete rerun.
