@@ -1,6 +1,6 @@
 # Reference outputs
 
-These CSVs are archived numerical outputs used to prepare the accepted manuscript. They are not raw data, and reading them does not constitute a rerun of the models. The names follow the accepted article. Tables 4 and S4 share the full contrast file; select M2 for Table 4.
+These CSVs are archived numerical outputs used to prepare the accepted manuscript. They are not raw data, and reading them does not constitute a rerun of the models. The names follow the accepted article. Tables 4 and S4 share the full contrast file; select M2 for Table 4. The reference-output CSVs are part of the research-data archive (https://doi.org/10.5281/zenodo.25523582), shared under CC BY-NC 4.0 and subject to source attribution. The repository's MIT software license does not apply to these data files.
 
 | Reference file | Original analytical output |
 |---|---|
