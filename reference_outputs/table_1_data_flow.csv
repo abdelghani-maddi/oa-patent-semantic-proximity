@@ -1,0 +1,9 @@
+step,n_rows,n_patents,n_works
+01 Raw NPR records,44778211,6788938,7112398
+"02 Publication-reference records (reftype == app, when available)",32701097,2909161,5210256
+03 USPTO publication-reference records,32696617,2904883,5209540
+04 USPTO publication-reference records with OpenAlex work ID,32696580,2904883,5209540
+05 Distinct USPTO patent-publication links,32696577,2904883,5209540
+06 Front-only USPTO links,19882137,2190007,3723000
+07 Body-only USPTO links,9616412,1182369,1897207
+08 Both USPTO links,3198028,497098,977247

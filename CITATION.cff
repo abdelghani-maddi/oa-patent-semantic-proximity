@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "Open access models, citation selection, and semantic proximity in patent-publication linkages"
+type: software
+authors:
+  - family-names: Maddi
+    given-names: Abdelghani
+  - family-names: Xi
+    given-names: Chongjun
+  - family-names: Chen
+    given-names: Xiaoting
+  - family-names: Dorsch
+    given-names: Isabelle
+  - family-names: Simard
+    given-names: Marc-André
+preferred-citation:
+  type: article
+  title: "Open access models, citation selection, and semantic proximity in patent-publication linkages"
+  authors:
+    - family-names: Maddi
+      given-names: Abdelghani
+    - family-names: Xi
+      given-names: Chongjun
+    - family-names: Chen
+      given-names: Xiaoting
+    - family-names: Dorsch
+      given-names: Isabelle
+    - family-names: Simard
+      given-names: Marc-André
+  journal: Quantitative Science Studies

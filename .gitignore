@@ -1,0 +1,16 @@
+data/
+outputs_revision_qss/
+outputs_semantic_validation/
+figures/
+*.rds
+*.RData
+*.Rhistory
+.Rhistory
+.Rproj.user/
+.Renviron
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

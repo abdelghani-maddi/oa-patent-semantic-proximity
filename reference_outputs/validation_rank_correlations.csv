@@ -1,0 +1,10 @@
+method_1,method_2,spearman
+sim_tfidf,sim_tfidf,0.9999999999999999
+sim_tfidf,sim_sbert_mini,0.5854460576759379
+sim_tfidf,sim_specter2,0.49240243391520666
+sim_sbert_mini,sim_tfidf,0.5854460576759379
+sim_sbert_mini,sim_sbert_mini,0.9999999999999999
+sim_sbert_mini,sim_specter2,0.7538526728310128
+sim_specter2,sim_tfidf,0.49240243391520666
+sim_specter2,sim_sbert_mini,0.7538526728310128
+sim_specter2,sim_specter2,1
