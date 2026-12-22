@@ -17,7 +17,7 @@ The study distinguishes representation of open access (OA) models in USPTO paten
 | `DATA.md` | Data requirements, schemas, provenance and outstanding archival work |
 | `CODE_PROVENANCE.md` | Source-script selection, modifications and limitations |
 
-The repository is designed to contain code and aggregate outputs, not the underlying millions of records or abstracts. The original source snapshots and the completed analytical data should be archived separately, subject to their reuse conditions.
+The repository contains code and aggregate outputs. The final scored dataset, validation scores, additional reference outputs and documentation are archived separately on [Zenodo](https://doi.org/10.5281/zenodo.25523582) (version 1.0, CC BY-NC 4.0). The complete upstream citation corpus and raw abstracts are not included. See DATA.md and the deposit's documentation for the inputs still required for end-to-end reconstruction.
 
 ## Setup
 
@@ -49,7 +49,7 @@ This route reproduces the visualizations and checks the published numbers, **not
 
 ## 2. From the archived scored analytical data
 
-Once the historical datasets have been retrieved (see DATA.md), place the following files in the exact locations:
+Download the final analytical RDS from Zenodo and place it in the first location below. The other historical inputs must be restored separately (see DATA.md); the aggregate outputs can be reused as described below.
 
 - `outputs_revision_qss/data_intermediate/semantic_full_scored_pairs_rich.rds`: filtered analytical sample;
 - `outputs_revision_qss/data_intermediate/scores_enriched_rich.rds`: unfiltered scored links, needed for coverage;
@@ -105,7 +105,7 @@ SPECTER2 uses `allenai/specter2_base` and the `allenai/specter2` proximity adapt
 
 ## 5. Semantic validation
 
-The historical validation compares 50,000 body-only cited pairs with 50,000 random and 50,000 matched publication-control pairs, seed 123. Use the original validation pair file, if available, to avoid changing the realized sample. To rebuild from the body-only input with the original sampling rules:
+The historical validation compares 50,000 body-only cited pairs with 50,000 random and 50,000 matched publication-control pairs, seed 123. The original validation-score CSV is available on Zenodo; the underlying validation pair file and raw texts are not included. Use the original validation pair file, if available, to avoid changing the realized sample. To rebuild from the body-only input with the original sampling rules:
 
 ```sh
 python python/build_validation_pairs.py --input data/patent_pub_pairs_body.jsonl --output outputs_semantic_validation/validation_pairs_body.jsonl
@@ -123,8 +123,10 @@ python tests/verify_reference_outputs.py
 Rscript tests/check_R.R
 ```
 
-Python smoke tests and aggregate checks can be run with small inputs. Full R model estimation and embedding inference require the original data and appropriate software/hardware. The archival cleanup has not itself rerun the full analysis. Before public release, run the complete workflow on the frozen inputs and compare estimates, counts and plots with the reference CSVs. Record the environment and results. See CODE_PROVENANCE.md for the cleanup decisions.
+Python smoke tests and aggregate checks can be run with small inputs. Full R model estimation and embedding inference require the original data and appropriate software/hardware. The archival cleanup has not itself rerun the full analysis. The complete workflow cannot yet be rerun from the public deposit alone. Once the missing frozen inputs are recovered, rerun it, compare estimates, counts and plots with the reference CSVs, and record the environment and results. See CODE_PROVENANCE.md for the cleanup decisions.
 
 ## Citation and availability
 
-See `CITATION.cff`. Add the published article DOI when assigned; add the research-data archive DOI to DATA.md and the article's data/code availability statement. Confirm the software license and redistribution rights with the authors before publishing the repository.
+See `CITATION.cff`. The article DOI will be added when assigned. Cite the data separately: Maddi, A., Xi, C., Chen, X., Dorsch, I., & Simard, M.-A. (2026). *Open access models, citation selection, and semantic proximity in patent-publication linkages: Analytical data and reference outputs* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25523582.
+
+The MIT license applies to the software, not to the underlying data or reference-output CSVs. The research data and numerical reference outputs are distributed under CC BY-NC 4.0, subject to the source attribution and reuse conditions documented in DATA.md and the Zenodo deposit.
